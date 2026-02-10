@@ -1,0 +1,14 @@
+<div class="card-body">
+    <h5 class="card-title">{{i.name}}</h5>
+    <p class="card-text">{{i.desc}}</p>
+    <a href="{% url 'filimprojectapp:detail' i.id %}" class="btn btn-primary">View Detail
+</div>
+</div>
+{% endfor %}
+</div>
+<div class="col-md-3">
+    <img src="{{i. img. url}}" card="card_img_top" alt=" " width="250" height="250px; ">
+</div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extendes 'base.html' %}
+{% block content %}
+<form method="POST">
+    {% csrf-token %}
+    {{f.as_p}}
+    <button type="submit">confirm</button>
+</form>
+{% endblock %}

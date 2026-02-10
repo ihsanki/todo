@@ -1,0 +1,11 @@
+{% extends 'base.html'% }
+{% block content %}
+
+<h2> create new task</h2>
+<form method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">add task</button>
+</form>
+<a href="{% url 'cbvhome' %}">Back to home</a>
+{% endblock %}
